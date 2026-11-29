@@ -28,3 +28,9 @@ A one-page guide so anyone can run the site.
 ## Accounts that go with the site
 
 Hostinger (domain), GitHub (repository), Cloudflare Web Analytics, Formspree (submission form), Google Search Console. A buyer needs each one transferred or replaced.
+
+## Files for AI assistants
+
+- `llms.txt` and `api/tools.json` are rebuilt from `data/tools.json` by `agent_files.py` on every build. Never edit them by hand.
+- Every page links to both, because AI agents find files through links.
+- The GitHub build also runs when `index.html` or the built pages change, so anything that overwrites them (such as an old weekly script on the PC) is undone automatically. Keep old builders switched off.

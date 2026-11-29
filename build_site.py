@@ -26,7 +26,12 @@ def main():
     data = json.loads((ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
     hl = json.loads((ROOT / "data" / "highlights.json").read_text(encoding="utf-8"))
     featured, picks = set(hl.get("featured", [])), set(hl.get("picks", []))
-    tools = [t for t in data["tools"] if t.get("verified")]
+    tools, _seen = [], set()
+    for t in data["tools"]:  # listed only, one entry per name (e.g. OnlyOffice / ONLYOFFICE)
+        _k = "".join(ch for ch in (t.get("name") or "").lower() if ch.isalnum())
+        if t.get("verified") and _k and _k not in _seen:
+            _seen.add(_k)
+            tools.append(t)
     tools.sort(key=lambda t: ((t.get("category") or "Other"), (t.get("name") or "").lower()))
     home = [t for t in tools if t.get("category") != MCP_CAT or (t.get("name") or "") in ALWAYS_HOME]
     mcp = [t for t in tools if t.get("category") == MCP_CAT and (t.get("name") or "") not in ALWAYS_HOME]
@@ -104,7 +109,7 @@ td a{{color:#00bcd4;text-decoration:none}}footer{{margin-top:24px;color:#8b949e;
 <tbody id="rows">
 {chr(10).join(trs)}
 </tbody></table></div>
-<footer>eutech.directory &middot; <a href="/#submit">Submit a tool</a> &middot; <a href="/privacy.html">Privacy</a></footer>
+<footer>eutech.directory &middot; <a href="/#submit">Submit a tool</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/llms.txt">For AI assistants</a> &middot; <a href="/api/tools.json">Data (JSON)</a></footer>
 </div>
 <script>
 function f(v){{v=v.toLowerCase();document.querySelectorAll('#rows tr').forEach(function(r){{r.style.display=r.textContent.toLowerCase().indexOf(v)>-1?'':'none';}});}}
@@ -121,3 +126,5 @@ if __name__ == "__main__":
     main()
     import build_pages
     build_pages.main()
+    import agent_files
+    agent_files.main()

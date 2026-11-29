@@ -5,6 +5,15 @@ on:
       - "data/**"
       - "site_template.html"
       - "build_site.py"
+      - "build_pages.py"
+      - "agent_files.py"
+      - "index.html"
+      - "mcp-servers/**"
+      - "tools/**"
+      - "category/**"
+      - "sitemap.xml"
+      - "llms.txt"
+      - "api/**"
   workflow_dispatch:
 
 permissions:
@@ -24,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A index.html mcp-servers tools category sitemap.xml
+          git add -A index.html mcp-servers tools category sitemap.xml llms.txt api
           if git diff --cached --quiet; then
             echo "No changes"
           else

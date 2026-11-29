@@ -1,81 +1,63 @@
 # eutech.directory
 
-> The largest directory of EU-built software — 4068 total tools, 3876 verified live. GDPR by default, no US cloud dependencies.
+> A directory of software from European companies (EU, EEA, UK and Switzerland) and open-source self-hosted projects, listed as alternatives to US software. 706 tools across 12 categories, plus a separate directory of 2,357 MCP servers. Updated 2026-11-29.
 
-## What is eutech.directory?
+## How listings are checked
 
-eutech.directory is the largest curated directory of EU-built and EU-hosted software alternatives.
-Every tool passes 5 verification checks: URL live, EU/UK headquarters confirmed, real description, active project, software product.
-Tools are re-verified monthly. Current live rate: 95.3%.
+- 483 listings have their company's home country confirmed on the company's own website (legal notice, imprint, terms or company register). The page checked is kept with each listing.
+- 312 listings are open-source projects you host yourself; there is no company behind them to check.
+- Tools whose country could not be confirmed are hidden until they are checked.
+- A European company does not automatically mean your data stays in Europe. Check where each provider stores data before you switch.
+- Featured tools and Editor's picks are chosen by the editors. No listing pays for placement.
 
-## Categories (13 total)
+## Data for AI agents
 
-- MCP Servers: 2379 tools
-- Project Management: 377 tools
-- Developer Tools: 289 tools
-- Email & Communication: 231 tools
-- Security & Privacy: 146 tools
-- Storage & Backup: 116 tools
-- Analytics & Data: 114 tools
-- AI & Automation: 83 tools
-- Cloud & Hosting: 67 tools
-- Other: 37 tools
-- Finance & Payments: 16 tools
-- HR & Team: 11 tools
-- Marketing & SEO: 10 tools
+- [All listed tools as JSON](https://eutech.directory/api/tools.json): name, category, country, source checked, website, page
+- [Sitemap](https://eutech.directory/sitemap.xml)
 
-## MCP Servers
+## Categories
 
-eutech.directory hosts the largest curated MCP server list outside Smithery and Glama — 2379 entries.
-MCP servers verified against schema validity, open source license, and maintenance activity.
+- [Project Management](https://eutech.directory/category/project-management/): 152 tools
+- [Developer Tools](https://eutech.directory/category/developer-tools/): 108 tools
+- [Email & Communication](https://eutech.directory/category/email---communication/): 93 tools
+- [Security & Privacy](https://eutech.directory/category/security---privacy/): 79 tools
+- [Analytics & Data](https://eutech.directory/category/analytics---data/): 54 tools
+- [Storage & Backup](https://eutech.directory/category/storage---backup/): 66 tools
+- [AI & Automation](https://eutech.directory/category/ai---automation/): 47 tools
+- [Cloud & Hosting](https://eutech.directory/category/cloud---hosting/): 53 tools
+- [Finance & Payments](https://eutech.directory/category/finance---payments/): 17 tools
+- [HR & Team](https://eutech.directory/category/hr---team/): 7 tools
+- [Marketing & SEO](https://eutech.directory/category/marketing---seo/): 8 tools
+- [Other](https://eutech.directory/category/other/): 21 tools
 
-## EU alternatives index
+## European alternatives to popular US tools
 
-- [EU alternative to Google Analytics](https://eutech-directory.github.io/alternatives/eu-alternative-to-google-analytics/)
-- [EU alternative to Mailchimp](https://eutech-directory.github.io/alternatives/eu-alternative-to-mailchimp/)
-- [EU alternative to Slack](https://eutech-directory.github.io/alternatives/eu-alternative-to-slack/)
-- [EU alternative to Zoom](https://eutech-directory.github.io/alternatives/eu-alternative-to-zoom/)
-- [EU alternative to Notion](https://eutech-directory.github.io/alternatives/eu-alternative-to-notion/)
-- [EU alternative to Google Drive](https://eutech-directory.github.io/alternatives/eu-alternative-to-google-drive/)
-- [EU alternative to Dropbox](https://eutech-directory.github.io/alternatives/eu-alternative-to-dropbox/)
-- [EU alternative to AWS](https://eutech-directory.github.io/alternatives/eu-alternative-to-aws/)
-- [EU alternative to GitHub](https://eutech-directory.github.io/alternatives/eu-alternative-to-github/)
-- [EU alternative to Jira](https://eutech-directory.github.io/alternatives/eu-alternative-to-jira/)
-- [EU alternative to Asana](https://eutech-directory.github.io/alternatives/eu-alternative-to-asana/)
-- [EU alternative to HubSpot](https://eutech-directory.github.io/alternatives/eu-alternative-to-hubspot/)
-- [EU alternative to Figma](https://eutech-directory.github.io/alternatives/eu-alternative-to-figma/)
-- [EU alternative to 1Password](https://eutech-directory.github.io/alternatives/eu-alternative-to-1password/)
-- [EU alternative to Datadog](https://eutech-directory.github.io/alternatives/eu-alternative-to-datadog/)
-- [EU alternative to SendGrid](https://eutech-directory.github.io/alternatives/eu-alternative-to-sendgrid/)
-- [EU alternative to Contentful](https://eutech-directory.github.io/alternatives/eu-alternative-to-contentful/)
-- [EU alternative to QuickBooks](https://eutech-directory.github.io/alternatives/eu-alternative-to-quickbooks/)
-- [EU alternative to Google Cloud](https://eutech-directory.github.io/alternatives/eu-alternative-to-google-cloud/)
-- [EU alternative to Salesforce](https://eutech-directory.github.io/alternatives/eu-alternative-to-salesforce/)
+- [European alternatives to 1Password (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-1password/)
+- [European alternatives to Asana (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-asana/)
+- [European alternatives to AWS (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-aws/)
+- [European alternatives to Contentful (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-contentful/)
+- [European alternatives to Datadog (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-datadog/)
+- [European alternatives to Dropbox (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-dropbox/)
+- [European alternatives to Figma (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-figma/)
+- [European alternatives to GitHub (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-github/)
+- [European alternatives to Google Analytics (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-google-analytics/)
+- [European alternatives to Google Cloud (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-google-cloud/)
+- [European alternatives to Google Drive (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-google-drive/)
+- [European alternatives to HubSpot (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-hubspot/)
+- [European alternatives to Jira (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-jira/)
+- [European alternatives to Mailchimp (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-mailchimp/)
+- [European alternatives to Notion (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-notion/)
+- [European alternatives to QuickBooks (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-quickbooks/)
+- [European alternatives to Salesforce (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-salesforce/)
+- [European alternatives to SendGrid (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-sendgrid/)
+- [European alternatives to Slack (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-slack/)
+- [European alternatives to Zoom (checked November 2026)](https://eutech.directory/alternatives/eu-alternative-to-zoom/)
 
-## Verification criteria
+## MCP servers
 
-1. Website returns HTTP 200 OK
-2. Headquarters or primary team in EU or UK
-3. Real product description (minimum 50 characters)
-4. Active project (updated within 2 years)
-5. Software product, not an agency or consultancy
+- [Directory of 2,357 MCP servers](https://eutech.directory/mcp-servers/), kept separate from the software directory
 
-## Featured listings
+## Contact
 
-Featured tools and Editor's picks are chosen by the editors. No listing pays for placement.
-
-## Submit a tool
-
-https://eutech-directory.github.io/#submit — reviewed in batches, usually within a few weeks
-
-## Related
-
-- [Legis-Link MCP](https://legis-link.com/app) — Construction compliance AI MCP server for UK/EU trades
-
-## Data
-
-- Total tools: 4068
-- Verified live: 3876 (95.3%)
-- Categories: 13
-- Last updated: 2026-05-13
-- GitHub: https://github.com/eutech-directory/eutech-directory.github.io
+- hello@eutech.directory
+- [Submit a tool](https://eutech.directory/#submit)

@@ -64,6 +64,7 @@ def page(title, desc, path, body, jsonld=None):
 <meta property="og:site_name" content="eutech.directory">
 <link rel="canonical" href="{BASE}{path}">
 <link rel="stylesheet" href="/style.css">
+<link rel="alternate" type="application/json" href="/api/tools.json" title="Listed tools (JSON)">
 {ld}
 {HEAD_ICONS}
 </head>
@@ -73,7 +74,7 @@ def page(title, desc, path, body, jsonld=None):
 {body}
 </main>
 <footer>
-  <p>eutech.directory &mdash; {date.today().year} &mdash; <a href="/">Browse all tools</a> &middot; <a href="/mcp-servers/">MCP servers</a> &middot; <a href="/privacy.html">Privacy</a></p>
+  <p>eutech.directory &mdash; {date.today().year} &mdash; <a href="/">Browse all tools</a> &middot; <a href="/mcp-servers/">MCP servers</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/llms.txt">For AI assistants</a> &middot; <a href="/api/tools.json">Data (JSON)</a></p>
   <p>A European company does not automatically mean your data stays in Europe. Check where each provider stores data before you switch.</p>
 </footer>
 {CF}
