@@ -2,8 +2,8 @@
  "name": "eutech.directory - listed tools",
  "description": "Software from European companies and open-source self-hosted projects, listed as alternatives to US software. Only listed tools are included; tools whose home country could not be confirmed are hidden until checked.",
  "url": "https://eutech.directory/api/tools.json",
- "updated": "2026-11-29",
- "count": 706,
+ "updated": "2026-12-20",
+ "count": 715,
  "fields": {
   "country": "company home country",
   "country_source": "page where the country was checked",
@@ -353,6 +353,16 @@
    "page": "https://eutech.directory/tools/rallly/",
    "replaces": "",
    "country": "United Kingdom"
+  },
+  {
+   "name": "Sachbearbeiter.io",
+   "category": "AI & Automation",
+   "description": "AI assistant for German tax firms that works in the inbox and DATEV: finds missing receipts and prepares booking entries and client drafts for approval. Each firm gets its own server in Germany.",
+   "website": "https://sachbearbeiter.io",
+   "page": "https://eutech.directory/tools/sachbearbeiter-io/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://sachbearbeiter.io/impressum"
   },
   {
    "name": "scryp",
@@ -4302,6 +4312,16 @@
    "type": "open-source project, self-hosted"
   },
   {
+   "name": "Kaptaain",
+   "category": "Project Management",
+   "description": "Client projects, contacts, tasks and meetings in one workspace for small service teams, from first sales contact to delivery. Free plan for two users. Hosted on IONOS in France; integrations and AI the customer chooses may use other regions.",
+   "website": "https://kaptaain.com/",
+   "page": "https://eutech.directory/tools/kaptaain/",
+   "replaces": "Asana, HubSpot CRM",
+   "country": "France",
+   "country_source": "https://kaptaain.com/portail-juridique/privacy"
+  },
+  {
    "name": "Kimai",
    "category": "Project Management",
    "description": "Track work time and print out a summary of your activities on demand. (Demo, Source Code) AGPL-3.0 PHP",
@@ -5847,6 +5867,16 @@
    "type": "open-source project, self-hosted"
   },
   {
+   "name": "TrustConsent",
+   "category": "Security & Privacy",
+   "description": "Cookie banners for agencies and website teams: records visitor choices, controls when scripts load and scans pages for cookies and third-party requests. Supports Google Consent Mode v2. Consent records stored in the EU. Free plan for one domain.",
+   "website": "https://www.trustcomponent.com/en/products/consent",
+   "page": "https://eutech.directory/tools/trustconsent/",
+   "replaces": "OneTrust, Termly",
+   "country": "Germany",
+   "country_source": "https://www.trustcomponent.com/en/legal/privacy-policy"
+  },
+  {
    "name": "Tryton",
    "category": "Security & Privacy",
    "description": "Free open source business solution. (Demo, Source Code) GPL-3.0 Python",
@@ -5863,6 +5893,66 @@
    "page": "https://eutech.directory/tools/uniqkey/",
    "replaces": "",
    "country": "Denmark"
+  },
+  {
+   "name": "VamiBlue",
+   "category": "Security & Privacy",
+   "description": "Traces security incident findings to cloud and endpoint evidence. SaaS or self-hosted; self-hosted customers choose where case data is stored and can use a local AI model.",
+   "website": "https://www.vamiblue.com/",
+   "page": "https://eutech.directory/tools/vamiblue/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn"
+  },
+  {
+   "name": "VamiGRC",
+   "category": "Security & Privacy",
+   "description": "Finds gaps in ISO 27001 assessments, records control decisions in the Statement of Applicability and checks the evidence behind them; also covers ISO 42001 AI risks. Data hosted in Germany; standard AI features may process requests in the US.",
+   "website": "https://vamigrc.com/?lang=en",
+   "page": "https://eutech.directory/tools/vamigrc/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn"
+  },
+  {
+   "name": "VamiGuard",
+   "category": "Security & Privacy",
+   "description": "Chrome and Edge extension that checks AI prompts locally for personal data and secrets before they are sent, replacing them with placeholders kept in the browser. Free for individuals.",
+   "website": "https://vamiguard.com/",
+   "page": "https://eutech.directory/tools/vamiguard/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn"
+  },
+  {
+   "name": "VamiRedteam",
+   "category": "Security & Privacy",
+   "description": "Reviews authorised AI-assisted penetration tests, with evidence and recommended fixes for each finding. Platform data stored in Germany; the AI processing region depends on the model chosen, with European and self-hosted models on request.",
+   "website": "https://vamiredteam.com/",
+   "page": "https://eutech.directory/tools/vamiredteam/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn"
+  },
+  {
+   "name": "VamiReverse",
+   "category": "Security & Privacy",
+   "description": "Malware analysis and reverse engineering of suspicious files, with reports linked to evidence. Hosted in Germany; local model requests stay in Germany, optional Claude or OpenAI requests are processed in the US.",
+   "website": "https://vamireverse.com/",
+   "page": "https://eutech.directory/tools/vamireverse/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn"
+  },
+  {
+   "name": "VamiThreat",
+   "category": "Security & Privacy",
+   "description": "Threat modelling with STRIDE and MAESTRO for software and security teams. Hosted in Germany; local models run in Germany, while Claude or OpenAI options process inputs in the US.",
+   "website": "https://vamithreat.com/",
+   "page": "https://eutech.directory/tools/vamithreat/",
+   "replaces": "",
+   "country": "Germany",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn"
   },
   {
    "name": "Vanilla Cookbook",

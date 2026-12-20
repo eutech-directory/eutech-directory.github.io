@@ -36019,6 +36019,96 @@
    "description": "Memory-Bridge MCP server](https://glama.ai/mcp/servers/zzhang82/Agent-Memory-Bridge/badges/score.svg)](https://glama.ai/mcp/servers/zzhang82/Agent-Memory-Bridge) 🐍 🏠 - MCP-native, local-first memory for coding agents tha...",
    "website": "https://github.com/zzhang82/Agent-Memory-Bridge",
    "verified": true
+  },
+  {
+   "name": "Kaptaain",
+   "category": "Project Management",
+   "country": "France",
+   "replaces": "Asana, HubSpot CRM",
+   "description": "Client projects, contacts, tasks and meetings in one workspace for small service teams, from first sales contact to delivery. Free plan for two users. Hosted on IONOS in France; integrations and AI the customer chooses may use other regions.",
+   "website": "https://kaptaain.com/",
+   "country_source": "https://kaptaain.com/portail-juridique/privacy",
+   "verified": true
+  },
+  {
+   "name": "VamiBlue",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "",
+   "description": "Traces security incident findings to cloud and endpoint evidence. SaaS or self-hosted; self-hosted customers choose where case data is stored and can use a local AI model.",
+   "website": "https://www.vamiblue.com/",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn",
+   "verified": true
+  },
+  {
+   "name": "VamiGRC",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "",
+   "description": "Finds gaps in ISO 27001 assessments, records control decisions in the Statement of Applicability and checks the evidence behind them; also covers ISO 42001 AI risks. Data hosted in Germany; standard AI features may process requests in the US.",
+   "website": "https://vamigrc.com/?lang=en",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn",
+   "verified": true
+  },
+  {
+   "name": "VamiRedteam",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "",
+   "description": "Reviews authorised AI-assisted penetration tests, with evidence and recommended fixes for each finding. Platform data stored in Germany; the AI processing region depends on the model chosen, with European and self-hosted models on request.",
+   "website": "https://vamiredteam.com/",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn",
+   "verified": true
+  },
+  {
+   "name": "VamiThreat",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "",
+   "description": "Threat modelling with STRIDE and MAESTRO for software and security teams. Hosted in Germany; local models run in Germany, while Claude or OpenAI options process inputs in the US.",
+   "website": "https://vamithreat.com/",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn",
+   "verified": true
+  },
+  {
+   "name": "VamiGuard",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "",
+   "description": "Chrome and Edge extension that checks AI prompts locally for personal data and secrets before they are sent, replacing them with placeholders kept in the browser. Free for individuals.",
+   "website": "https://vamiguard.com/",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn",
+   "verified": true
+  },
+  {
+   "name": "VamiReverse",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "",
+   "description": "Malware analysis and reverse engineering of suspicious files, with reports linked to evidence. Hosted in Germany; local model requests stay in Germany, optional Claude or OpenAI requests are processed in the US.",
+   "website": "https://vamireverse.com/",
+   "country_source": "https://www.companyhouse.de/en/VamiSec-GmbH-Bonn",
+   "verified": true
+  },
+  {
+   "name": "Sachbearbeiter.io",
+   "category": "AI & Automation",
+   "country": "Germany",
+   "replaces": "",
+   "description": "AI assistant for German tax firms that works in the inbox and DATEV: finds missing receipts and prepares booking entries and client drafts for approval. Each firm gets its own server in Germany.",
+   "website": "https://sachbearbeiter.io",
+   "country_source": "https://sachbearbeiter.io/impressum",
+   "verified": true
+  },
+  {
+   "name": "TrustConsent",
+   "category": "Security & Privacy",
+   "country": "Germany",
+   "replaces": "OneTrust, Termly",
+   "description": "Cookie banners for agencies and website teams: records visitor choices, controls when scripts load and scans pages for cookies and third-party requests. Supports Google Consent Mode v2. Consent records stored in the EU. Free plan for one domain.",
+   "website": "https://www.trustcomponent.com/en/products/consent",
+   "country_source": "https://www.trustcomponent.com/en/legal/privacy-policy",
+   "verified": true
   }
  ]
 }

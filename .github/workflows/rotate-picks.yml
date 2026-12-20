@@ -1,0 +1,34 @@
+name: Rotate editor's picks
+on:
+  schedule:
+    - cron: "17 3 1 * *"      # 03:17 UTC on the 1st of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick this month's tools
+        run: python rotate_picks.py
+      - name: Rebuild the site
+        run: python build_site.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in data/highlights.json index.html mcp-servers tools category sitemap.xml llms.txt api; do
+            if [ -e "$p" ]; then git add -A "$p"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Rotate editor's picks"
+            git push
+          fi

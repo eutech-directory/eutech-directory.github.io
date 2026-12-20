@@ -1,10 +1,10 @@
 # eutech.directory
 
-> A directory of software from European companies (EU, EEA, UK and Switzerland) and open-source self-hosted projects, listed as alternatives to US software. 706 tools across 12 categories, plus a separate directory of 2,357 MCP servers. Updated 2026-11-29.
+> A directory of software from European companies (EU, EEA, UK and Switzerland) and open-source self-hosted projects, listed as alternatives to US software. 715 tools across 12 categories, plus a separate directory of 2,357 MCP servers. Updated 2026-12-20.
 
 ## How listings are checked
 
-- 483 listings have their company's home country confirmed on the company's own website (legal notice, imprint, terms or company register). The page checked is kept with each listing.
+- 492 listings have their company's home country confirmed on the company's own website (legal notice, imprint, terms or company register). The page checked is kept with each listing.
 - 312 listings are open-source projects you host yourself; there is no company behind them to check.
 - Tools whose country could not be confirmed are hidden until they are checked.
 - A European company does not automatically mean your data stays in Europe. Check where each provider stores data before you switch.
@@ -17,13 +17,13 @@
 
 ## Categories
 
-- [Project Management](https://eutech.directory/category/project-management/): 152 tools
+- [Project Management](https://eutech.directory/category/project-management/): 153 tools
 - [Developer Tools](https://eutech.directory/category/developer-tools/): 108 tools
 - [Email & Communication](https://eutech.directory/category/email---communication/): 93 tools
-- [Security & Privacy](https://eutech.directory/category/security---privacy/): 79 tools
+- [Security & Privacy](https://eutech.directory/category/security---privacy/): 86 tools
 - [Analytics & Data](https://eutech.directory/category/analytics---data/): 54 tools
 - [Storage & Backup](https://eutech.directory/category/storage---backup/): 66 tools
-- [AI & Automation](https://eutech.directory/category/ai---automation/): 47 tools
+- [AI & Automation](https://eutech.directory/category/ai---automation/): 48 tools
 - [Cloud & Hosting](https://eutech.directory/category/cloud---hosting/): 53 tools
 - [Finance & Payments](https://eutech.directory/category/finance---payments/): 17 tools
 - [HR & Team](https://eutech.directory/category/hr---team/): 7 tools

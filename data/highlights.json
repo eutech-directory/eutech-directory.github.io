@@ -3,8 +3,27 @@
   "Legis-Link MCP"
  ],
  "picks": [
-  "Aruba Cloud",
-  "Internxt"
+  "Nextcloud",
+  "Hetzner"
  ],
- "note": "Featured and Editor's picks are chosen by the editors and are not paid. Edit these lists to rotate them."
+ "note": "Featured and Editor's picks are chosen by the editors and are not paid. Picks rotate on the 1st of each month through the editors' shortlist in pick_pool; edit pick_pool to change which tools can be picked.",
+ "pick_pool": [
+  "Aruba Cloud",
+  "Internxt",
+  "Nextcloud",
+  "Hetzner",
+  "OVHcloud",
+  "Plausible",
+  "pretix",
+  "Mailbox.org",
+  "Threema",
+  "Filen",
+  "Vivaldi",
+  "PrestaShop",
+  "Shopware",
+  "Adyen",
+  "TrustConsent"
+ ],
+ "picks_per_month": 2,
+ "rotated": "2026-12"
 }
