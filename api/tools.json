@@ -2,7 +2,7 @@
  "name": "eutech.directory - listed tools",
  "description": "Software from European companies and open-source self-hosted projects, listed as alternatives to US software. Only listed tools are included; tools whose home country could not be confirmed are hidden until checked.",
  "url": "https://eutech.directory/api/tools.json",
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "count": 715,
  "fields": {
   "country": "company home country",
