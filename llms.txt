@@ -1,6 +1,6 @@
 # eutech.directory
 
-> A directory of software from European companies (EU, EEA, UK and Switzerland) and open-source self-hosted projects, listed as alternatives to US software. 715 tools across 12 categories, plus a separate directory of 2,357 MCP servers. Updated 2026-12-28.
+> A directory of software from European companies (EU, EEA, UK and Switzerland) and open-source self-hosted projects, listed as alternatives to US software. 715 tools across 12 categories, plus a separate directory of 2,357 MCP servers. Updated 2027-01-01.
 
 ## How listings are checked
 
